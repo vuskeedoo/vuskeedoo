@@ -2,7 +2,7 @@
 
 **Cloud Infrastructure Engineer** · AWS · Terraform · Kubernetes · CI/CD
 
-## Featured cloud infrastructure projects
+## Featured Cloud Infrastructure projects
 
 ### [AWS Infrastructure Platform](https://github.com/vuskeedoo/aws-infrastructure-platform)
 
